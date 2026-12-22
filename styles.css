@@ -2795,3 +2795,14 @@ body.rtl .poster-preview-badge {
 #success-stories {
     scroll-margin-top: 84px;
 }
+
+.btn-book-seat.btn-closed,
+.btn-book-seat.btn-closed:hover,
+.btn-book-seat.btn-closed:active {
+    background: #94a3b8;
+    box-shadow: none;
+    transform: none;
+    cursor: not-allowed;
+    opacity: 0.85;
+    pointer-events: none;
+}
